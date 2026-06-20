@@ -1,0 +1,4 @@
+CURRENTDIR=${0%/*}
+
+ls $CURRENTDIR
+
